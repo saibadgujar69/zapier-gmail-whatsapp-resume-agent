@@ -15,7 +15,7 @@ No-code **Zapier Agent** workflow triggered on new **Gmail** messages, configure
 ![Zapier Agent Trigger, Resume Source & Preview](AgenticAI4.jpg)[cite: 95, 96, 97]
 
 ### WhatsApp Alert Output
-![Zapier WhatsApp Alerts](Whatsapp_20Msg.jpeg)[cite: 93]
+![Zapier WhatsApp Alerts](Whatsapp_Msg.jpeg)[cite: 93]
 
 ## Notes & Scope
 * This showcase documents the **Zapier** Gmail-to-WhatsApp agent setup and alert outputs without custom backend code.
